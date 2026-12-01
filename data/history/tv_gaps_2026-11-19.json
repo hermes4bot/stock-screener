@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-19",
+  "scanned_at": "2026-11-19T15:30:02",
+  "source": "tradingview",
+  "min_gap_pct": 10.0,
+  "total_gaps": 7,
+  "gaps": [
+    {
+      "symbol": "INHD",
+      "close": 2.3,
+      "premarket_price": 3.18,
+      "gap_pct": 80.87,
+      "premarket_volume": 7872966,
+      "volume": 7048970,
+      "market_cap": 5797335.999999999,
+      "description": "Inno Holdings Inc.",
+      "sector": "Producer Manufacturing",
+      "tier": "50%+"
+    },
+    {
+      "symbol": "GMM",
+      "close": 1.55,
+      "premarket_price": 1.9001,
+      "gap_pct": 34.19,
+      "premarket_volume": 13068569,
+      "volume": 39936362,
+      "market_cap": 15114044,
+      "description": "Global Mofy AI Limited",
+      "sector": "Technology Services",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "SEAT",
+      "close": 1.28,
+      "premarket_price": 2.62,
+      "gap_pct": 32.03,
+      "premarket_volume": 53154493,
+      "volume": 103562,
+      "market_cap": 14666848,
+      "description": "Vivid Seats Inc.",
+      "sector": "Consumer Services",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "LGHL",
+      "close": 0.8601,
+      "premarket_price": 1.0996,
+      "gap_pct": 22.08,
+      "premarket_volume": 19651572,
+      "volume": 138444,
+      "market_cap": 39688,
+      "description": "Lion Group Holding Ltd.",
+      "sector": "Finance",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "SLS",
+      "close": 17.95,
+      "premarket_price": 15.4289,
+      "gap_pct": -13.59,
+      "premarket_volume": 6482830,
+      "like_volume": 35754729,
+      "volume": 35754729,
+      "market_cap": 3659272102,
+      "description": "SELLAS Life Sciences Group, Inc.",
+      "sector": "Health Technology",
+      "tier": "10%+"
+    },
+    {
+      "symbol": "SKHX",
+      "close": 6.47,
+      "premarket_price": 7.12,
+      "gap_pct": 10.2,
+      "premarket_volume": 331260,
+      "volume": 2004150,
+      "market_cap": null,
+      "description": "Leverage Shares 2X Long SK Hynix Daily ETF",
+      "sector": "Miscellaneous",
+      "tier": "10%+"
+    },
+    {
+      "symbol": "SKDD",
+      "close": 11.71,
+      "premarket_price": 10.5,
+      "gap_pct": -10.16,
+      "premarket_volume": 205048,
+      "like_volume": 1847147,
+      "volume": 1847147,
+      "market_cap": null,
+      "description": "GraniteShares 2x Short SK Hynix Daily ETF",
+      "sector": "Miscellaneous",
+      "tier": "10%+"
+    }
+  ]
+}

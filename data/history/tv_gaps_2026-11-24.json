@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-24",
+  "scanned_at": "2026-11-24T15:30:01",
+  "source": "tradingview",
+  "min_gap_pct": 10.0,
+  "total_gaps": 6,
+  "gaps": [
+    {
+      "symbol": "BDRX",
+      "close": 1.96,
+      "premarket_price": 2.13,
+      "gap_pct": 40.31,
+      "premarket_volume": 1731138,
+      "volume": 16010,
+      "market_cap": 1027509.9999999999,
+      "description": "Biodexa Pharmaceuticals plc",
+      "sector": "Health Technology",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "APUS",
+      "close": 1.5,
+      "premarket_price": 1.99,
+      "gap_pct": 40.0,
+      "premarket_volume": 5386519,
+      "volume": 3925828,
+      "market_cap": 2771439,
+      "description": "Apimeds Pharmaceuticals US, Inc.",
+      "sector": "Health Technology",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "AKAN",
+      "close": 2.58,
+      "premarket_price": 3.2391,
+      "gap_pct": 23.64,
+      "premarket_volume": 2622654,
+      "volume": 6635703,
+      "market_cap": 6793206.999999999,
+      "description": "Akanda Corp.",
+      "sector": "Process Industries",
+      "tier": "20%+"
+    },
+    {
+      "symbol": "FLNC",
+      "close": 3.8,
+      "premarket_price": 4.581,
+      "gap_pct": 17.11,
+      "premarket_volume": 3255834,
+      "volume": 11114154,
+      "market_cap": 701466199,
+      "description": "Fluence Energy, Inc.",
+      "sector": "Producer Manufacturing",
+      "tier": "10%+"
+    },
+    {
+      "symbol": "SAIQ",
+      "close": 2.7,
+      "premarket_price": 2.75,
+      "gap_pct": 14.44,
+      "premarket_volume": 278656,
+      "volume": 174701,
+      "market_cap": 80503663.99999999,
+      "description": "WISeSat.Space Holdings Corp.",
+      "sector": "Finance",
+      "tier": "10%+"
+    },
+    {
+      "symbol": "INSM",
+      "close": 149.09,
+      "premarket_price": 170.63,
+      "gap_pct": 12.68,
+      "premarket_volume": 13440731,
+      "volume": 4624677,
+      "market_cap": 32707409623,
+      "description": "Insmed Incorporated",
+      "sector": "Health Technology",
+      "tier": "10%+"
+    }
+  ]
+}
